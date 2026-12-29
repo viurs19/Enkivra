@@ -1,0 +1,6 @@
+{
+  "name": "شفاء - العيادة والصيدلية",
+  "description": "منصة عربية متكاملة لإدارة العيادات والمواعيد والوصفات الطبية والصيدلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
